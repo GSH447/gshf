@@ -172,7 +172,7 @@ const Hero2 = () => {
             
             {/* Stat 1 */}
             <div className="p-6 lg:p-0 border-b lg:border-b-0 lg:border-r border-white/10 flex flex-col justify-center">
-              <span className="text-[#E3BE50] text-5xl md:text-4xl lg:text-5xl mb-2" style={{ fontFamily: "Georgia, serif" }}>3</span>
+              <span className="text-[#E3BE50] text-5xl md:text-4xl lg:text-5xl mb-2" style={{ fontFamily: "Georgia, serif" }}>5</span>
               <p className="text-white text-xs lg:text-sm leading-snug">open heart operations completed</p>
               <p className="text-white text-xs lg:text-sm leading-snug">in our first surgical series</p>
             </div>
